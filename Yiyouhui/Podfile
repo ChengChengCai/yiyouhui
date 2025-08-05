@@ -1,0 +1,19 @@
+# Uncomment the next line to define a global platform for your project
+platform :ios, '15.0'
+target 'Yiyouhui' do
+  # Comment the next line if you don't want to use dynamic frameworks
+  use_frameworks!
+
+  # 常用库
+#  pod 'SnapKit'                 # 自动布局
+
+  post_install do |installer|
+      installer.pods_project.targets.each do |target|
+          target.build_configurations.each do |config|
+              config.build_settings['IPHONEOS_DEPLOYMENT_TARGET'] = '15.0'
+              config.build_settings.delete('EXCLUDED_ARCHS')
+          end
+      end
+  end
+
+end

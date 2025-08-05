@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		615FC4A69C1B09EC40F22DF9 /* Pods_Yiyouhui.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 9ED04563A165D6C9C5BC7E1F /* Pods_Yiyouhui.framework */; };
+		80E985542E41CC8000BCCA52 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 80E985472E41CC8000BCCA52 /* Assets.xcassets */; };
+		80E985552E41CC8000BCCA52 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 80E9854C2E41CC8000BCCA52 /* Main.storyboard */; };
+		80E985562E41CC8000BCCA52 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 80E9854A2E41CC8000BCCA52 /* LaunchScreen.storyboard */; };
+		80E985572E41CC8000BCCA52 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985522E41CC8000BCCA52 /* AppDelegate.swift */; };
+		80E985652E41CE1B00BCCA52 /* BaseViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985642E41CE1B00BCCA52 /* BaseViewController.swift */; };
+		80E985672E41CE3100BCCA52 /* BaseNavigationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985662E41CE3100BCCA52 /* BaseNavigationController.swift */; };
+		80E985692E41CE3E00BCCA52 /* BaseMainTabController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985682E41CE3E00BCCA52 /* BaseMainTabController.swift */; };
+		80E9856B2E41D23200BCCA52 /* AppColors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9856A2E41D23200BCCA52 /* AppColors.swift */; };
+		80E9856D2E41D27200BCCA52 /* AppFonts.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9856C2E41D27200BCCA52 /* AppFonts.swift */; };
+		80E9856F2E41D3D000BCCA52 /* Adaptation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9856E2E41D3D000BCCA52 /* Adaptation.swift */; };
+		80E985782E41D6E100BCCA52 /* HomePage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985772E41D6E100BCCA52 /* HomePage.swift */; };
+		80E9857A2E41D72A00BCCA52 /* ChooseBuy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E985792E41D72A00BCCA52 /* ChooseBuy.swift */; };
+		80E9857C2E41D73600BCCA52 /* LiveBroadcast.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9857B2E41D73600BCCA52 /* LiveBroadcast.swift */; };
+		80E9857E2E41D74400BCCA52 /* FriendCircle.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9857D2E41D74400BCCA52 /* FriendCircle.swift */; };
+		80E985802E41D75300BCCA52 /* MyAccount.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80E9857F2E41D75300BCCA52 /* MyAccount.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		371357B7FD558BD247789A1F /* Pods-Yiyouhui.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yiyouhui.release.xcconfig"; path = "Target Support Files/Pods-Yiyouhui/Pods-Yiyouhui.release.xcconfig"; sourceTree = "<group>"; };
+		80E985152E41C8CA00BCCA52 /* Yiyouhui.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yiyouhui.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		80E985472E41CC8000BCCA52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		80E985482E41CC8000BCCA52 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		80E985492E41CC8000BCCA52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		80E9854B2E41CC8000BCCA52 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		80E985522E41CC8000BCCA52 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		80E985642E41CE1B00BCCA52 /* BaseViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseViewController.swift; sourceTree = "<group>"; };
+		80E985662E41CE3100BCCA52 /* BaseNavigationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseNavigationController.swift; sourceTree = "<group>"; };
+		80E985682E41CE3E00BCCA52 /* BaseMainTabController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseMainTabController.swift; sourceTree = "<group>"; };
+		80E9856A2E41D23200BCCA52 /* AppColors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppColors.swift; sourceTree = "<group>"; };
+		80E9856C2E41D27200BCCA52 /* AppFonts.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppFonts.swift; sourceTree = "<group>"; };
+		80E9856E2E41D3D000BCCA52 /* Adaptation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Adaptation.swift; sourceTree = "<group>"; };
+		80E985772E41D6E100BCCA52 /* HomePage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomePage.swift; sourceTree = "<group>"; };
+		80E985792E41D72A00BCCA52 /* ChooseBuy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChooseBuy.swift; sourceTree = "<group>"; };
+		80E9857B2E41D73600BCCA52 /* LiveBroadcast.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveBroadcast.swift; sourceTree = "<group>"; };
+		80E9857D2E41D74400BCCA52 /* FriendCircle.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FriendCircle.swift; sourceTree = "<group>"; };
+		80E9857F2E41D75300BCCA52 /* MyAccount.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MyAccount.swift; sourceTree = "<group>"; };
+		9ED04563A165D6C9C5BC7E1F /* Pods_Yiyouhui.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yiyouhui.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		A0ABFD02447499AE36312E93 /* Pods-Yiyouhui.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yiyouhui.debug.xcconfig"; path = "Target Support Files/Pods-Yiyouhui/Pods-Yiyouhui.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		80E985122E41C8CA00BCCA52 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				615FC4A69C1B09EC40F22DF9 /* Pods_Yiyouhui.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		1D23C7F1BB5415FE22E1C9DE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				A0ABFD02447499AE36312E93 /* Pods-Yiyouhui.debug.xcconfig */,
+				371357B7FD558BD247789A1F /* Pods-Yiyouhui.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		62AEC9C5AFBBFE72F8ECB35D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				9ED04563A165D6C9C5BC7E1F /* Pods_Yiyouhui.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		80E9850C2E41C8CA00BCCA52 = {
+			isa = PBXGroup;
+			children = (
+				80E985522E41CC8000BCCA52 /* AppDelegate.swift */,
+				80E9855B2E41CD0B00BCCA52 /* Yiyouhui */,
+				80E985162E41C8CA00BCCA52 /* Products */,
+				1D23C7F1BB5415FE22E1C9DE /* Pods */,
+				62AEC9C5AFBBFE72F8ECB35D /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		80E985162E41C8CA00BCCA52 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				80E985152E41C8CA00BCCA52 /* Yiyouhui.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		80E9855B2E41CD0B00BCCA52 /* Yiyouhui */ = {
+			isa = PBXGroup;
+			children = (
+				80E9855C2E41CD2B00BCCA52 /* Public */,
+				80E9855D2E41CD3C00BCCA52 /* Class */,
+				80E9855F2E41CD8A00BCCA52 /* Resources */,
+				80E985602E41CD9500BCCA52 /* Utilities */,
+				80E985612E41CD9E00BCCA52 /* Vendor */,
+				80E985622E41CDB300BCCA52 /* LocalData */,
+				80E9855E2E41CD7700BCCA52 /* Other */,
+			);
+			path = Yiyouhui;
+			sourceTree = "<group>";
+		};
+		80E9855C2E41CD2B00BCCA52 /* Public */ = {
+			isa = PBXGroup;
+			children = (
+				80E985632E41CE0100BCCA52 /* BaseController */,
+			);
+			path = Public;
+			sourceTree = "<group>";
+		};
+		80E9855D2E41CD3C00BCCA52 /* Class */ = {
+			isa = PBXGroup;
+			children = (
+				80E985702E41D59D00BCCA52 /* Iphone-UI */,
+				80E985712E41D5A900BCCA52 /* Ipad-UI */,
+			);
+			path = Class;
+			sourceTree = "<group>";
+		};
+		80E9855E2E41CD7700BCCA52 /* Other */ = {
+			isa = PBXGroup;
+			children = (
+				80E985472E41CC8000BCCA52 /* Assets.xcassets */,
+				80E985482E41CC8000BCCA52 /* Info.plist */,
+				80E9854A2E41CC8000BCCA52 /* LaunchScreen.storyboard */,
+				80E9854C2E41CC8000BCCA52 /* Main.storyboard */,
+			);
+			path = Other;
+			sourceTree = "<group>";
+		};
+		80E9855F2E41CD8A00BCCA52 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				80E9856A2E41D23200BCCA52 /* AppColors.swift */,
+				80E9856C2E41D27200BCCA52 /* AppFonts.swift */,
+				80E9856E2E41D3D000BCCA52 /* Adaptation.swift */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		80E985602E41CD9500BCCA52 /* Utilities */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utilities;
+			sourceTree = "<group>";
+		};
+		80E985612E41CD9E00BCCA52 /* Vendor */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Vendor;
+			sourceTree = "<group>";
+		};
+		80E985622E41CDB300BCCA52 /* LocalData */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = LocalData;
+			sourceTree = "<group>";
+		};
+		80E985632E41CE0100BCCA52 /* BaseController */ = {
+			isa = PBXGroup;
+			children = (
+				80E985642E41CE1B00BCCA52 /* BaseViewController.swift */,
+				80E985662E41CE3100BCCA52 /* BaseNavigationController.swift */,
+				80E985682E41CE3E00BCCA52 /* BaseMainTabController.swift */,
+			);
+			path = BaseController;
+			sourceTree = "<group>";
+		};
+		80E985702E41D59D00BCCA52 /* Iphone-UI */ = {
+			isa = PBXGroup;
+			children = (
+				80E985722E41D5BC00BCCA52 /* Home Page */,
+				80E985732E41D5FA00BCCA52 /* Choose Buy */,
+				80E985762E41D65500BCCA52 /* Live Broadcast */,
+				80E985742E41D62A00BCCA52 /* Friend Circle */,
+				80E985752E41D65200BCCA52 /* My Account */,
+			);
+			path = "Iphone-UI";
+			sourceTree = "<group>";
+		};
+		80E985712E41D5A900BCCA52 /* Ipad-UI */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = "Ipad-UI";
+			sourceTree = "<group>";
+		};
+		80E985722E41D5BC00BCCA52 /* Home Page */ = {
+			isa = PBXGroup;
+			children = (
+				80E985772E41D6E100BCCA52 /* HomePage.swift */,
+			);
+			path = "Home Page";
+			sourceTree = "<group>";
+		};
+		80E985732E41D5FA00BCCA52 /* Choose Buy */ = {
+			isa = PBXGroup;
+			children = (
+				80E985792E41D72A00BCCA52 /* ChooseBuy.swift */,
+			);
+			path = "Choose Buy";
+			sourceTree = "<group>";
+		};
+		80E985742E41D62A00BCCA52 /* Friend Circle */ = {
+			isa = PBXGroup;
+			children = (
+				80E9857D2E41D74400BCCA52 /* FriendCircle.swift */,
+			);
+			path = "Friend Circle";
+			sourceTree = "<group>";
+		};
+		80E985752E41D65200BCCA52 /* My Account */ = {
+			isa = PBXGroup;
+			children = (
+				80E9857F2E41D75300BCCA52 /* MyAccount.swift */,
+			);
+			path = "My Account";
+			sourceTree = "<group>";
+		};
+		80E985762E41D65500BCCA52 /* Live Broadcast */ = {
+			isa = PBXGroup;
+			children = (
+				80E9857B2E41D73600BCCA52 /* LiveBroadcast.swift */,
+			);
+			path = "Live Broadcast";
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		80E985142E41C8CA00BCCA52 /* Yiyouhui */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 80E985282E41C8CA00BCCA52 /* Build configuration list for PBXNativeTarget "Yiyouhui" */;
+			buildPhases = (
+				2628C7DE85163D165F0E5C61 /* [CP] Check Pods Manifest.lock */,
+				80E985112E41C8CA00BCCA52 /* Sources */,
+				80E985122E41C8CA00BCCA52 /* Frameworks */,
+				80E985132E41C8CA00BCCA52 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Yiyouhui;
+			productName = Yiyouhui;
+			productReference = 80E985152E41C8CA00BCCA52 /* Yiyouhui.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		80E9850D2E41C8CA00BCCA52 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					80E985142E41C8CA00BCCA52 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 80E985102E41C8CA00BCCA52 /* Build configuration list for PBXProject "Yiyouhui" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 80E9850C2E41C8CA00BCCA52;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 80E985162E41C8CA00BCCA52 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				80E985142E41C8CA00BCCA52 /* Yiyouhui */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		80E985132E41C8CA00BCCA52 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80E985542E41CC8000BCCA52 /* Assets.xcassets in Resources */,
+				80E985552E41CC8000BCCA52 /* Main.storyboard in Resources */,
+				80E985562E41CC8000BCCA52 /* LaunchScreen.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		2628C7DE85163D165F0E5C61 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Yiyouhui-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		80E985112E41C8CA00BCCA52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				80E9856D2E41D27200BCCA52 /* AppFonts.swift in Sources */,
+				80E985572E41CC8000BCCA52 /* AppDelegate.swift in Sources */,
+				80E9856F2E41D3D000BCCA52 /* Adaptation.swift in Sources */,
+				80E9857A2E41D72A00BCCA52 /* ChooseBuy.swift in Sources */,
+				80E9857E2E41D74400BCCA52 /* FriendCircle.swift in Sources */,
+				80E985692E41CE3E00BCCA52 /* BaseMainTabController.swift in Sources */,
+				80E985652E41CE1B00BCCA52 /* BaseViewController.swift in Sources */,
+				80E9856B2E41D23200BCCA52 /* AppColors.swift in Sources */,
+				80E9857C2E41D73600BCCA52 /* LiveBroadcast.swift in Sources */,
+				80E985802E41D75300BCCA52 /* MyAccount.swift in Sources */,
+				80E985672E41CE3100BCCA52 /* BaseNavigationController.swift in Sources */,
+				80E985782E41D6E100BCCA52 /* HomePage.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		80E9854A2E41CC8000BCCA52 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				80E985492E41CC8000BCCA52 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		80E9854C2E41CC8000BCCA52 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				80E9854B2E41CC8000BCCA52 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		80E985292E41C8CA00BCCA52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A0ABFD02447499AE36312E93 /* Pods-Yiyouhui.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6MCV9D6Y2G;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yiyouhui/Other/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To read and add documents into digital ones you want to fax, Tiny Fax needs to access your photos.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gateon.Yiyouhui;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		80E9852A2E41C8CA00BCCA52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 371357B7FD558BD247789A1F /* Pods-Yiyouhui.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 6MCV9D6Y2G;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yiyouhui/Other/Info.plist;
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "To read and add documents into digital ones you want to fax, Tiny Fax needs to access your photos.";
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIRequiresFullScreen = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 15;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.gateon.Yiyouhui;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		80E9852B2E41C8CA00BCCA52 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 6MCV9D6Y2G;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		80E9852C2E41C8CA00BCCA52 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 6MCV9D6Y2G;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		80E985102E41C8CA00BCCA52 /* Build configuration list for PBXProject "Yiyouhui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80E9852B2E41C8CA00BCCA52 /* Debug */,
+				80E9852C2E41C8CA00BCCA52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		80E985282E41C8CA00BCCA52 /* Build configuration list for PBXNativeTarget "Yiyouhui" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				80E985292E41C8CA00BCCA52 /* Debug */,
+				80E9852A2E41C8CA00BCCA52 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 80E9850D2E41C8CA00BCCA52 /* Project object */;
+}
